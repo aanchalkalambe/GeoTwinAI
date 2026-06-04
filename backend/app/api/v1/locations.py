@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 
-from app.db.deps import get_db
+from app.db.dependencies import get_db
 from app.models.location import Location
 from app.schemas.location import LocationCreate, LocationResponse
 

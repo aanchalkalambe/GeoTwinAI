@@ -1,0 +1,18 @@
+services:
+  postgis:
+    image: postgis/postgis:17-3.5
+    container_name: geotwin-postgis
+
+    environment:
+      POSTGRES_DB: geotwinai
+      POSTGRES_USER: geotwin
+      POSTGRES_PASSWORD: geotwin123
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+
+volumes:
+  postgis_data:

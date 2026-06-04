@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Database
+*.db
+
+# VS Code
+.vscode/
+
+# Alembic cache
+alembic/versions/__pycache__/
+
+# Node
+node_modules/
+
+# Logs
+*.log
